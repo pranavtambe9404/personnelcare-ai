@@ -1,0 +1,79 @@
+{
+  "deployment_duration_months": {
+    "median": 12.0,
+    "mean": 11.726,
+    "std": 5.363,
+    "min": 1.0,
+    "max": 29.0
+  },
+  "avg_daily_duty_hours": {
+    "median": 9.9,
+    "mean": 9.963,
+    "std": 1.52,
+    "min": 6.0,
+    "max": 14.3
+  },
+  "night_shifts_per_month": {
+    "median": 8.0,
+    "mean": 7.839,
+    "std": 3.659,
+    "min": 0.0,
+    "max": 18.0
+  },
+  "recent_leave_days": {
+    "median": 11.0,
+    "mean": 11.416,
+    "std": 4.21,
+    "min": 0.0,
+    "max": 24.0
+  },
+  "transfer_frequency_2yr": {
+    "median": 2.0,
+    "mean": 1.742,
+    "std": 1.001,
+    "min": 0.0,
+    "max": 5.0
+  },
+  "avg_rest_hours": {
+    "median": 7.5,
+    "mean": 7.517,
+    "std": 1.081,
+    "min": 4.2,
+    "max": 10.6
+  },
+  "training_days_per_quarter": {
+    "median": 8.0,
+    "mean": 8.537,
+    "std": 3.42,
+    "min": 0.0,
+    "max": 20.0
+  },
+  "wellness_survey_score": {
+    "median": 61.9,
+    "mean": 61.295,
+    "std": 15.409,
+    "min": 16.5,
+    "max": 98.0
+  },
+  "sleep_quality_score": {
+    "median": 3.0,
+    "mean": 3.192,
+    "std": 0.962,
+    "min": 1.0,
+    "max": 5.0
+  },
+  "fatigue_score": {
+    "median": 3.0,
+    "mean": 2.827,
+    "std": 0.989,
+    "min": 1.0,
+    "max": 5.0
+  },
+  "workload_score": {
+    "median": 3.0,
+    "mean": 2.945,
+    "std": 0.969,
+    "min": 1.0,
+    "max": 5.0
+  }
+}

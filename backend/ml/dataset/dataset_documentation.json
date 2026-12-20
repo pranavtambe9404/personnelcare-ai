@@ -1,0 +1,32 @@
+{
+  "dataset_name": "PersonnelCare AI Synthetic Wellness & Workload Dataset",
+  "disclaimer": "100% synthetic/simulated academic dataset. Does NOT represent real CAPF, Armed Forces, or uniformed personnel data.",
+  "raw_row_count": 2215,
+  "injected_missing_cells": 44,
+  "injected_duplicate_rows": 15,
+  "features": {
+    "deployment_duration_months": "Months on current deployment (1-36)",
+    "avg_daily_duty_hours": "Average daily duty hours (6.0-16.0)",
+    "night_shifts_per_month": "Number of night shifts in past 30 days (0-20)",
+    "recent_leave_days": "Leave days taken in past 90 days (0-30)",
+    "transfer_frequency_2yr": "Transfers during the past 2 years (0-5)",
+    "avg_rest_hours": "Average daily rest/recovery hours (3.5-11.0)",
+    "training_days_per_quarter": "Intensive training days per quarter (0-25)",
+    "wellness_survey_score": "Aggregate self-reported wellness index, higher=better (15-98)",
+    "sleep_quality_score": "Self-reported sleep quality (1=Very Poor, 5=Very Good)",
+    "fatigue_score": "Self-reported physical fatigue (1=Very Low, 5=Very High)",
+    "workload_score": "Self-reported workload pressure (1=Very Low, 5=Very High)"
+  },
+  "excluded_protected_features": [
+    "gender",
+    "age",
+    "religion",
+    "region_of_origin"
+  ],
+  "label_distribution_raw": {
+    "Moderate Risk Indicator": 930,
+    "Low Risk Indicator": 915,
+    "High Risk Indicator": 370
+  },
+  "label_generation_method": "Weighted normalized composite risk index across operational workload and self-reported wellness indicators plus Gaussian contextual noise (sigma=6.8). Thresholds: <38 Low Risk Indicator, 38-58 Moderate Risk Indicator, >=58 High Risk Indicator."
+}

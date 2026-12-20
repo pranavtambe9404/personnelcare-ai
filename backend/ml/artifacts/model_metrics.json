@@ -1,0 +1,216 @@
+{
+  "version_tag": "v1.0-20261220115031",
+  "trained_at": "2026-12-20T11:50:31.403100+00:00",
+  "selected_model": "Random Forest Classifier",
+  "selection_criterion": "Highest weighted F1-score on stratified 20% hold-out test set",
+  "dataset_summary": {
+    "source_file": "backend/ml/dataset/synthetic_personnel_wellness.csv",
+    "is_synthetic": true,
+    "raw_rows": 2215,
+    "duplicates_removed": 15,
+    "clean_rows": 2200,
+    "missing_values_imputed": 44,
+    "train_rows": 1760,
+    "test_rows": 440,
+    "class_distribution": {
+      "Moderate Risk Indicator": 922,
+      "Low Risk Indicator": 912,
+      "High Risk Indicator": 366
+    }
+  },
+  "models_comparison": [
+    {
+      "algorithm_name": "Logistic Regression",
+      "accuracy": 0.7545,
+      "precision_weighted": 0.7601,
+      "recall_weighted": 0.7545,
+      "f1_weighted": 0.7525,
+      "cv_mean_accuracy": 0.7597,
+      "cv_std_accuracy": 0.0136,
+      "confusion_matrix": [
+        [
+          146,
+          36,
+          0
+        ],
+        [
+          32,
+          119,
+          34
+        ],
+        [
+          0,
+          6,
+          67
+        ]
+      ],
+      "labels": [
+        "Low Risk Indicator",
+        "Moderate Risk Indicator",
+        "High Risk Indicator"
+      ],
+      "per_class_report": {
+        "Low Risk Indicator": {
+          "precision": 0.8202,
+          "recall": 0.8022,
+          "f1": 0.8111,
+          "support": 182
+        },
+        "Moderate Risk Indicator": {
+          "precision": 0.7391,
+          "recall": 0.6432,
+          "f1": 0.6879,
+          "support": 185
+        },
+        "High Risk Indicator": {
+          "precision": 0.6634,
+          "recall": 0.9178,
+          "f1": 0.7701,
+          "support": 73
+        }
+      },
+      "feature_importances": {
+        "avg_daily_duty_hours": 0.1597,
+        "wellness_survey_score": 0.1573,
+        "night_shifts_per_month": 0.127,
+        "deployment_duration_months": 0.113,
+        "sleep_quality_score": 0.1128,
+        "workload_score": 0.0803,
+        "avg_rest_hours": 0.0722,
+        "fatigue_score": 0.0699,
+        "transfer_frequency_2yr": 0.0511,
+        "recent_leave_days": 0.0373,
+        "training_days_per_quarter": 0.0192
+      }
+    },
+    {
+      "algorithm_name": "Random Forest Classifier",
+      "accuracy": 0.7614,
+      "precision_weighted": 0.7644,
+      "recall_weighted": 0.7614,
+      "f1_weighted": 0.7623,
+      "cv_mean_accuracy": 0.7614,
+      "cv_std_accuracy": 0.0318,
+      "confusion_matrix": [
+        [
+          143,
+          39,
+          0
+        ],
+        [
+          28,
+          135,
+          22
+        ],
+        [
+          0,
+          16,
+          57
+        ]
+      ],
+      "labels": [
+        "Low Risk Indicator",
+        "Moderate Risk Indicator",
+        "High Risk Indicator"
+      ],
+      "per_class_report": {
+        "Low Risk Indicator": {
+          "precision": 0.8363,
+          "recall": 0.7857,
+          "f1": 0.8102,
+          "support": 182
+        },
+        "Moderate Risk Indicator": {
+          "precision": 0.7105,
+          "recall": 0.7297,
+          "f1": 0.72,
+          "support": 185
+        },
+        "High Risk Indicator": {
+          "precision": 0.7215,
+          "recall": 0.7808,
+          "f1": 0.75,
+          "support": 73
+        }
+      },
+      "feature_importances": {
+        "wellness_survey_score": 0.2743,
+        "avg_daily_duty_hours": 0.1667,
+        "deployment_duration_months": 0.1245,
+        "avg_rest_hours": 0.109,
+        "night_shifts_per_month": 0.1076,
+        "recent_leave_days": 0.0468,
+        "sleep_quality_score": 0.0421,
+        "workload_score": 0.037,
+        "fatigue_score": 0.0346,
+        "training_days_per_quarter": 0.0341,
+        "transfer_frequency_2yr": 0.0233
+      }
+    }
+  ],
+  "selected_metrics": {
+    "algorithm_name": "Random Forest Classifier",
+    "accuracy": 0.7614,
+    "precision_weighted": 0.7644,
+    "recall_weighted": 0.7614,
+    "f1_weighted": 0.7623,
+    "cv_mean_accuracy": 0.7614,
+    "cv_std_accuracy": 0.0318,
+    "confusion_matrix": [
+      [
+        143,
+        39,
+        0
+      ],
+      [
+        28,
+        135,
+        22
+      ],
+      [
+        0,
+        16,
+        57
+      ]
+    ],
+    "labels": [
+      "Low Risk Indicator",
+      "Moderate Risk Indicator",
+      "High Risk Indicator"
+    ],
+    "per_class_report": {
+      "Low Risk Indicator": {
+        "precision": 0.8363,
+        "recall": 0.7857,
+        "f1": 0.8102,
+        "support": 182
+      },
+      "Moderate Risk Indicator": {
+        "precision": 0.7105,
+        "recall": 0.7297,
+        "f1": 0.72,
+        "support": 185
+      },
+      "High Risk Indicator": {
+        "precision": 0.7215,
+        "recall": 0.7808,
+        "f1": 0.75,
+        "support": 73
+      }
+    },
+    "feature_importances": {
+      "wellness_survey_score": 0.2743,
+      "avg_daily_duty_hours": 0.1667,
+      "deployment_duration_months": 0.1245,
+      "avg_rest_hours": 0.109,
+      "night_shifts_per_month": 0.1076,
+      "recent_leave_days": 0.0468,
+      "sleep_quality_score": 0.0421,
+      "workload_score": 0.037,
+      "fatigue_score": 0.0346,
+      "training_days_per_quarter": 0.0341,
+      "transfer_frequency_2yr": 0.0233
+    }
+  },
+  "disclaimer": "Metrics reflect performance on a synthetic academic dataset. Model probabilities are NOT clinically validated diagnostic probabilities."
+}
